@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خريطة الحرية — جيل زد | التسجيل في يوم الكرامة</title>
+  <meta name="description" content="منصة الحشد والتنظيم الرقمي الآمن لجيل زد. سجل صوتك في محافظتك وشارك في اللجان الشعبية بهوية محمية بالكامل." />
+  <meta property="og:title" content="خريطة الحرية — جيل زد | التسجيل في يوم الكرامة" />
+  <meta property="og:description" content="صوّت الآن ليعلموا أن الشعب المصري ما زال حياً.. اصنع الفارق بصوتك في محافظتك!" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+
+  <!-- الشريط العلوي المعماري النظيف -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-cluster">
+        <img src="./assets/logo-genz002.png" alt="شعار جيل زد" class="brand-mark" />
+        <span class="brand-name">خريطة الحرية</span>
+        <span class="brand-tag">حركة جيل زد</span>
+      </div>
+
+      <nav class="header-nav">
+        <a href="#hero-sec" class="nav-link">٠١ النداء</a>
+        <a href="#counter-sec" class="nav-link">٠٢ العداد القومي</a>
+        <a href="#map-sec" class="nav-link">٠٣ خريطة المحافظات</a>
+        <a href="#protocol-sec" class="nav-link">٠٤ بروتوكول الأمان</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="user-nav-status"></div>
+        <button class="btn-pill btn-flame" onclick="openRegistrationModal()">
+          <span>التسجيل في يوم الكرامة</span>
+          <span class="btn-arrow-circle">←</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding: 0 1.25rem;">
+
+    <!-- ١. قسم الصدارة (خلفية بيضاء نقية + شبكة معمارية + تداخل لوني ناري هادئ + زر ضخم واضح) -->
+    <section class="hero-stage" id="hero-sec">
+      <div class="hero-glow-orb"></div>
+      <div class="hero-giant-watermark">يوم الكرامة</div>
+
+      <div class="hero-top-meta">
+        <span>٠١ / نداء الاصطفاف والفرز الجغرافي الآمن</span>
+        <span>٢٧ محافظة مصرية  +  جميع المراكز والأقسام</span>
+        <span>تشفير كامل للهوية بدون رقم هاتف أو اسم حقيقي</span>
+      </div>
+
+      <div class="hero-main-layout">
+        <div>
+          <div class="hero-kicker">
+            <span class="pulse-dot"></span>
+            <span>حركة جيل زد — من التفاعل المبعثر إلى القوة المنظمة</span>
+          </div>
+
+          <h1 class="hero-display-title">
+            لا تكن صوتاً معزولاً..<br />
+            <span class="flame-text">كن رقماً يهزّ الخريطة.</span>
+          </h1>
+
+          <p class="hero-description">
+            خريطة الحرية تحوّل ملايين المؤمنين بالتغيير من كتلة صامتة إلى ثقل حقيقي موزون في كل محافظة ومركز. سجّل موقعك الجغرافي بمعرف رمزي آمن تماماً، وارفع نسبة محافظتك نحو الكتلة الحرجة.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn-pill btn-flame btn-flame-lg" onclick="openRegistrationModal()">
+              <span>التسجيل في يوم الكرامة</span>
+              <span class="btn-arrow-circle">←</span>
+            </button>
+            <button class="btn-pill btn-ghost" onclick="openRecoveryModal()">
+              استعادة حساب مسجل
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-emblem-showcase">
+          <div class="hero-emblem-halo">
+            <img src="./assets/logo-genz002.png" alt="شعار جيل زد الناري" class="hero-emblem-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ٢. اللوحة النارية المتداخلة: عداد إجمالي المصوتين والمشاركين في عموم مصر -->
+    <section class="crimson-slab" id="counter-sec">
+      <div class="crimson-slab-top">
+        <span>٠٢ / النبض الحي المباشر من قاعدة البيانات</span>
+        <span>موزون بالتعداد السكاني الفعلي لكل محافظة</span>
+      </div>
+
+      <div class="crimson-slab-center">
+        <div class="slab-subtitle">إجمالي المصوتين والمشاركين المسجلين في عموم مصر</div>
+        <div class="slab-mega-counter" id="national-total-number">١١٬٣٢٠</div>
+        <div class="slab-manifesto">صوّت الآن ليعلموا أن الشعب المصري ما زال حياً.. اصنع الفارق بصوتك!</div>
+
+        <div class="slab-progress-wrap">
+          <div class="slab-progress-track">
+            <div class="slab-progress-fill" id="national-progress-bar" style="width: 12%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- شريط الأرقام الأربعة المعماري (بفواصل رفيعة بدون صناديق مزدحمة) -->
+      <div class="slab-metrics-strip">
+        <div class="slab-metric-cell">
+          <div class="slab-metric-num" id="national-pct-text">١٠.٧٪</div>
+          <div class="slab-metric-label">نسبة إنجاز المرحلة الأولى الموزونة بالسكان</div>
+        </div>
+        <div class="slab-metric-cell">
+          <div class="slab-metric-num" id="national-target-number">١٠٥٬٩٩٠</div>
+          <div class="slab-metric-label">الهدف المرحلي الأول لعموم المحافظات</div>
+        </div>
+        <div class="slab-metric-cell">
+          <div class="slab-metric-num" id="national-committees-number">٤٬٥٤٠</div>
+          <div class="slab-metric-label">مشاركون موثقون في اللجان الشعبية</div>
+        </div>
+        <div class="slab-metric-cell">
+          <div class="slab-metric-num">٢٧</div>
+          <div class="slab-metric-label">محافظة مصرية مربوطة لحظياً بالخريطة</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ٣. استوديو الخريطة التفاعلية والنسب الموزونة بعدد سكان المحافظات (خلفية بيضاء هادئة ومنظمة) -->
+    <section class="map-studio-section" id="map-sec">
+      <div class="section-index-bar">
+        <span>٠٣ / الخريطة الجغرافية ونسب المحافظات</span>
+        <span>اضغط على أي محافظة في الخريطة أو اخترها من الشريط لعرض مراكزها</span>
+      </div>
+
+      <div class="studio-header-row">
+        <div>
+          <h2 class="studio-title">خريطة الانتشار الشعبي في المحافظات</h2>
+          <p style="color:var(--ink-soft);font-size:1rem;margin-top:0.3rem;">
+            كل محافظة تُقاس نسبتها بعدل وفق تعداد سكانها الفعلي وليس برقم ثابت عشوائي.
+          </p>
+        </div>
+        <button class="btn-pill btn-ghost" onclick="shareGovernorateAchievement()">
+          📢 مشاركة نسبة المحافظة
+        </button>
+      </div>
+
+      <div class="studio-grid">
+
+        <!-- اليمين: العرض التحريري النظيف للمحافظة المختارة -->
+        <div class="editorial-gov-panel" id="gov-details-panel">
+          <div class="gov-Big-header">
+            <h3 class="gov-display-name" id="sel-gov-name">محافظة القاهرة</h3>
+            <span class="gov-pop-pill" id="sel-gov-pop">التعداد: ١٠.٣ مليون نسمة</span>
+          </div>
+
+          <div class="gov-editorial-numbers">
+            <div class="gov-ed-col">
+              <div class="gov-ed-num accent" id="sel-gov-pct">١٣.٨٪</div>
+              <div class="gov-ed-lbl">نسبة تحقيق الهدف السكاني</div>
+            </div>
+            <div class="gov-ed-col">
+              <div class="gov-ed-num" id="sel-gov-reg">١٬٤٢٢</div>
+              <div class="gov-ed-lbl">مسجل فعلي بالمحافظة</div>
+            </div>
+            <div class="gov-ed-col">
+              <div class="gov-ed-num" id="sel-gov-target">١٠٬٣٠٠</div>
+              <div class="gov-ed-lbl">الهدف الموزون بالسكان</div>
+            </div>
+          </div>
+
+          <div style="height:6px;background:var(--paper);border-radius:99px;overflow:hidden;margin-bottom:1.75rem;">
+            <div id="sel-gov-bar" style="height:100%;background:linear-gradient(90deg, var(--crimson), var(--ember));width:15%;transition:width 0.35s ease;"></div>
+          </div>
+
+          <div class="subdivisions-clean-list">
+            <div style="display:flex;justify-content:space-between;font-size:0.82rem;font-weight:800;color:var(--ink-muted);margin-bottom:0.5rem;">
+              <span>أبرز المراكز والأقسام تفاعلاً في المحافظة</span>
+              <span>اللجان الشعبية: <strong id="sel-gov-committees" style="color:var(--ink);">٦١٠</strong></span>
+            </div>
+            <div id="sel-gov-subdivisions"></div>
+          </div>
+
+          <button class="btn-pill btn-dark-pill" style="width:100%;margin-bottom:1.75rem;" onclick="openRegistrationModal(AppState.selectedGovId)">
+            ✦ سجّل صوتك في هذه المحافظة الآن ←
+          </button>
+
+          <!-- بحث واختيار سريع للمحافظات بأزرار كبسولية هادئة -->
+          <div style="border-top:1px solid var(--line);padding-top:1.25rem;">
+            <input type="search" id="gov-search-input" class="form-input" placeholder="ابحث عن محافظة أخرى أو اختر من الأسفل..." style="margin-bottom:0.65rem;padding:0.65rem 1rem;" />
+            <div class="gov-pills-scroller" id="gov-ranking-list"></div>
+          </div>
+        </div>
+
+        <!-- اليسار: خريطة مصر التفاعلية النقية -->
+        <div class="map-stage-box">
+          <svg id="egypt-map-svg" class="egypt-svg" aria-label="خريطة محافظات مصر"></svg>
+
+          <div class="map-scale-bar">
+            <span class="scale-chip"><span class="scale-swatch" style="background:#990f02;"></span> حشد متقدم (+٣٥٪)</span>
+            <span class="scale-chip"><span class="scale-swatch" style="background:#e03609;"></span> حشد نشط (١٥٪ - ٣٥٪)</span>
+            <span class="scale-chip"><span class="scale-swatch" style="background:#ff7b3d;"></span> متوسط (٨٪ - ١٥٪)</span>
+            <span class="scale-chip"><span class="scale-swatch" style="background:#e6ded6;"></span> بداية التحرك</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ٤. بروتوكول الأمان واللجان الشعبية (بأسلوب الشبكة المعمارية الداكنة ٠١ / ٠٢ / ٠٣) -->
+    <section class="protocol-section" id="protocol-sec">
+      <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,0.14);padding-bottom:1rem;font-size:0.82rem;font-weight:700;color:rgba(255,255,255,0.65);">
+        <span>٠٤ / بروتوكول الأمان وتكامل الخطوة التالية</span>
+        <span>مصمم لحماية الهوية الفردية وبناء القوة الجماعية</span>
+      </div>
+
+      <div style="margin-top:2rem;max-width:680px;">
+        <h2 style="font-size:clamp(1.75rem,3.2vw,2.5rem);font-weight:900;line-height:1.2;">
+          من الصوت الفردي الآمن إلى اللجان الشعبية المنظمة
+        </h2>
+      </div>
+
+      <div class="protocol-grid">
+        <div class="protocol-card">
+          <div>
+            <div class="protocol-num">٠١ / هوية محمية بالكامل</div>
+            <div class="protocol-title">تسجيل بمعرف رمزي ورمز استرداد</div>
+            <p class="protocol-desc">
+              لا نطلب اسمك الحقيقي ولا رقم هاتفك ولا بريدك الإلكتروني. تختار اسماً مستعاراً وكلمة مرور مبسطة، ويمنحك النظام رمز استرداد سرياً خاصاً بك لاستعادة حسابك في أي وقت.
+            </p>
+          </div>
+        </div>
+
+        <div class="protocol-card">
+          <div>
+            <div class="protocol-num">٠٢ / درع الخصوصية الإلزامي</div>
+            <div class="protocol-title">تأمين حسابك قبل الربط</div>
+            <p class="protocol-desc">
+              عقب التصويت، تظهر لك نافذة منتصف الشاشة لتعلمك خطوة بخطوة كيف تخفي رقم هاتفك واسمك في تطبيق المراسلة قبل تفعيل زر الانضمام للجان الشعبية.
+            </p>
+          </div>
+        </div>
+
+        <div class="protocol-card">
+          <div>
+            <div class="protocol-num">٠٣ / الخطوة التنظيمية التالية</div>
+            <div class="protocol-title">شارك في اللجان الشعبية بمنطقتك</div>
+            <p class="protocol-desc">
+              عند اكتمال الكتلة الحرجة في مركزك أو قسمك، تتحول النقاط المسجلة إلى لجان شعبية واعية تتلقى التوجيهات الخاصة بمنطقتها الجغرافية بأمان تام.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- شريط الهاتف السفلي العائم عند لمس أي محافظة على الخريطة -->
+  <div id="mobile-gov-toast" class="mobile-gov-toast">
+    <div>
+      <div id="toast-gov-title" style="font-weight:900;font-size:0.92rem;">محافظة القاهرة</div>
+    </div>
+    <div style="display:flex;gap:0.45rem;">
+      <a href="#gov-details-panel" class="btn-pill btn-ghost" style="color:#fff;border-color:rgba(255,255,255,0.3);padding:0.4rem 0.85rem;font-size:0.8rem;" onclick="document.getElementById('mobile-gov-toast').classList.remove('visible')">الأرقام</a>
+      <button class="btn-pill btn-flame" style="padding:0.4rem 0.95rem;font-size:0.8rem;" onclick="openRegistrationModal(AppState.selectedGovId)">سجل هنا</button>
+    </div>
+  </div>
+
+  <!-- نافذة التسجيل في يوم الكرامة -->
+  <div id="registration-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeRegistrationModal()">✕</button>
+      <div class="hero-kicker" style="margin-bottom:0.4rem;">
+        <span class="pulse-dot"></span>
+        <span>خطوة واحدة تفصلك عن الاصطفاف</span>
+      </div>
+      <h2 style="font-size:1.6rem;font-weight:900;margin-bottom:0.35rem;">التسجيل في يوم الكرامة</h2>
+      <p style="font-size:0.92rem;color:var(--ink-soft);margin-bottom:1.25rem;">
+        اختر معرفاً رمزياً وكلمة مرور بسيطة (٦ أحرف أو أرقام)، وسنمنحك فوراً رمز استرداد خاصاً بك لحماية حسابك.
+      </p>
+
+      <div id="reg-error-msg" style="display:none;background:#fef2f2;color:#b91c1c;border:1px solid #f87171;padding:0.75rem;border-radius:12px;margin-bottom:1rem;font-weight:700;font-size:0.9rem;"></div>
+
+      <form id="registration-form" style="display:grid;gap:0.95rem;">
+        <div>
+          <label style="display:block;font-weight:800;font-size:0.88rem;margin-bottom:0.35rem;">المعرف الرمزي (الاسم المستعار الآمن):</label>
+          <input type="text" id="reg-username" class="form-input" placeholder="مثال: حر_المعادي_٢٠٢٦" required minlength="3" maxlength="32" />
+        </div>
+
+        <div>
+          <label style="display:block;font-weight:800;font-size:0.88rem;margin-bottom:0.35rem;">كلمة المرور (٦ أحرف أو أرقام على الأقل):</label>
+          <input type="password" id="reg-password" class="form-input" placeholder="أدخل ٦ أحرف أو أرقام يسهل عليك تذكرها" required minlength="6" />
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;">
+          <div>
+            <label style="display:block;font-weight:800;font-size:0.88rem;margin-bottom:0.35rem;">المحافظة:</label>
+            <select id="reg-gov-select" class="form-select" required></select>
+          </div>
+          <div>
+            <label style="display:block;font-weight:800;font-size:0.88rem;margin-bottom:0.35rem;">المركز أو القسم:</label>
+            <select id="reg-sub-select" class="form-select" required></select>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;">
+          <div>
+            <label style="display:block;font-weight:800;font-size:0.88rem;margin-bottom:0.35rem;">الفئة العمرية:</label>
+            <select id="reg-age-group" class="form-select" required>
+              <option value="18-24">من ١٨ إلى ٢٤ سنة (جيل زد)</option>
+              <option value="25-34">من ٢٥ إلى ٣٤ سنة</option>
+              <option value="35-44">من ٣٥ إلى ٤٤ سنة</option>
+              <option value="45+">٤٥ سنة فأكثر</option>
+            </select>
+          </div>
+          <div>
+            <label style="display:block;font-weight:800;font-size:0.88rem;margin-bottom:0.35rem;">التواجد الحالي:</label>
+            <div style="display:flex;gap:0.75rem;padding-top:0.55rem;font-size:0.9rem;font-weight:700;">
+              <label style="display:flex;align-items:center;gap:0.35rem;cursor:pointer;">
+                <input type="radio" name="reg-residence" value="inside_egypt" checked /> داخل مصر
+              </label>
+              <label style="display:flex;align-items:center;gap:0.35rem;cursor:pointer;">
+                <input type="radio" name="reg-residence" value="abroad" /> بالخارج
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" id="reg-submit-btn" class="btn-pill btn-flame btn-flame-lg" style="width:100%;margin-top:0.4rem;">
+          <span>تأكيد التسجيل في يوم الكرامة الآن</span>
+          <span class="btn-arrow-circle">←</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- نافذة منتصف الشاشة فور التصويت: درع الأمان الإلزامي + زر «شارك في اللجان الشعبية» -->
+  <div id="committee-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeCommitteeModal()">✕</button>
+
+      <div id="comm-gov-badge" style="display:inline-block;background:rgba(224,54,9,0.1);color:var(--flame);font-weight:900;font-size:0.86rem;padding:0.35rem 0.9rem;border-radius:99px;margin-bottom:0.65rem;">
+        تم تسجيل صوتك في محافظتك بنجاح!
+      </div>
+
+      <h2 style="font-size:1.5rem;font-weight:900;line-height:1.3;">
+        خطوتك التنظيمية التالية: شارك في اللجان الشعبية بمنطقتك
+      </h2>
+
+      <div style="margin-top:0.85rem;">
+        <div style="font-size:0.82rem;font-weight:800;color:var(--ink-muted);">احتفظ برمز الاسترداد السري الخاص بك (تستعيد به حسابك لو نسيت كلمة المرور):</div>
+        <div id="comm-recovery-code" class="recovery-code-box">GZ-0000-XX</div>
+      </div>
+
+      <div class="security-alert-box">
+        <div style="font-weight:900;font-size:1rem;margin-bottom:0.45rem;color:var(--crimson);">⚠️ درع أمانك الإلزامي قبل ربط التليجرام:</div>
+        <ol style="padding-right:1.2rem;font-size:0.88rem;display:grid;gap:0.35rem;font-weight:600;color:var(--ink-soft);">
+          <li>افتح إعدادات الخصوصية في التليجرام واجعل <strong>«من يمكنه رؤية رقم هاتفي» = «لا أحد»</strong>.</li>
+          <li>غيّر اسمك الظاهر إلى <strong>اسم رمزي</strong> وأزل أي صورة شخصية تكشف هويتك.</li>
+          <li>المنصة لا تسحب رقمك ولا اسمك مطلقاً، بل تربط مركزك الجغرافي برمز مشفر لتلقي توجيهات منطقتك فقط.</li>
+        </ol>
+        <label style="display:flex;align-items:center;gap:0.55rem;margin-top:0.85rem;font-weight:900;cursor:pointer;background:#fff;padding:0.65rem 0.85rem;border-radius:12px;border:1px solid var(--ember);">
+          <input type="checkbox" id="privacy-confirm-check" style="width:18px;height:18px;" />
+          <span style="font-size:0.88rem;">أقر بأنني أخفيت رقم هاتفي واسمي الحقيقي ومستعد للانضمام الآمن</span>
+        </label>
+      </div>
+
+      <button id="join-committee-btn" class="btn-pill btn-flame btn-flame-lg" style="width:100%;" disabled>
+        <span>شارك في اللجان الشعبية بمنطقتك</span>
+        <span class="btn-arrow-circle">←</span>
+      </button>
+
+      <div style="margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+        <span style="font-size:0.86rem;font-weight:700;color:var(--ink-muted);">ادعُ أصدقاءك لرفع نسبة محافظتكم:</span>
+        <button id="share-achievement-btn" class="btn-pill btn-ghost" onclick="shareGovernorateAchievement()">
+          📢 نسخ دعوة المحافظة
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة استعادة كلمة المرور عبر رمز الاسترداد -->
+  <div id="recovery-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeRecoveryModal()">✕</button>
+      <h2 style="font-size:1.45rem;font-weight:900;margin-bottom:0.4rem;">استعادة الحساب برمز الاسترداد</h2>
+      <p style="font-size:0.9rem;color:var(--ink-soft);margin-bottom:1.1rem;">
+        أدخل معرفك الرمزي ورمز الاسترداد الذي حصلت عليه عند التسجيل لتعيين كلمة مرور جديدة فوراً.
+      </p>
+      <div id="rec-error-msg" style="display:none;background:#fef2f2;color:#b91c1c;padding:0.7rem;border-radius:10px;margin-bottom:0.85rem;font-weight:700;"></div>
+      <div id="rec-success-msg" style="display:none;background:#f0fdf4;color:#15803d;padding:0.7rem;border-radius:10px;margin-bottom:0.85rem;font-weight:700;"></div>
+
+      <form id="recovery-form" style="display:grid;gap:0.85rem;">
+        <input type="text" id="rec-username" class="form-input" placeholder="المعرف الرمزي الخاص بك" required />
+        <input type="text" id="rec-code" class="form-input" placeholder="رمز الاسترداد (مثال: GZ-4829-K7)" required />
+        <input type="password" id="rec-new-password" class="form-input" placeholder="كلمة المرور الجديدة (٦ أحرف أو أرقام على الأقل)" required minlength="6" />
+        <button type="submit" class="btn-pill btn-dark-pill" style="width:100%;">تحديث كلمة المرور واستعادة الحساب</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="./assets/egypt-map-data.js"></script>
+  <script src="./assets/db-client.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
